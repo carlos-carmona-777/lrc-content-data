@@ -1,0 +1,57 @@
+name: Publicar Release del contenido editorial
+
+# Gemelo del workflow de lame-content-data, sin los dataFiles litúrgicos
+# (Las Respuestas Católicas no tiene módulo litúrgico). El bundle NO se genera
+# aquí: lo produce publish-content.mjs en local (repo SWIFT, migracion/) y
+# este Action solo arma el Release con lo que llegó por push.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "content-manifest*.json"
+      - "content_bundle*.json"
+      - "*.jpg"
+      - "*.jpeg"
+      - "*.png"
+      - "*.webp"
+      - "*.mp3"
+      - "*.m4a"
+      - "*.wav"
+      - "*.aac"
+      - "*.mp4"
+      - "*.mov"
+      - "*.m4v"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Leer contentVersion del manifest
+        id: meta
+        run: echo "version=$(jq -r .contentVersion content-manifest.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Crear Release con el bundle + imágenes + manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          TAG="v${{ steps.meta.outputs.version }}-b${{ github.run_number }}"
+          echo "Publicando $TAG"
+          shopt -s nullglob
+          gh release create "$TAG" \
+            content-manifest*.json content_bundle*.json \
+            *.jpg *.jpeg *.png *.webp \
+            *.mp3 *.m4a *.wav *.aac *.mp4 *.mov *.m4v \
+            --title "Contenido v${{ steps.meta.outputs.version }} (build ${{ github.run_number }})" \
+            --notes "Publicado automáticamente al actualizar el contenido editorial. 'latest' apunta aquí."

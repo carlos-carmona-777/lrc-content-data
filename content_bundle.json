@@ -1,0 +1,123 @@
+{
+  "sections": [],
+  "definitions": [],
+  "documents": [],
+  "appInfo": {
+    "name": "Las Respuestas Católicas",
+    "tagline": "",
+    "description": "Respuestas claras a las preguntas de la fe católica.",
+    "footerText": "",
+    "version": "1.0",
+    "imageBlockAnimation": "slideUpFade",
+    "headerImageAnimation": "none",
+    "imageBlockAnimDelay": 100,
+    "imageBlockAnimDuration": 550,
+    "headingUppercase": false,
+    "headingFontSizePhone": 22,
+    "headingFontSizeTablet": 28,
+    "headingColor": "#B5922A",
+    "noteFontSizeDelta": -1,
+    "noteAsSheet": true,
+    "headerImageParallax": true,
+    "imageBlockParallax": true,
+    "imgSliderTextAnimation": "slideUpFade",
+    "portadaDesign": "A",
+    "cardDesign": "B"
+  },
+  "modules": {
+    "defsInFAB": false,
+    "defsAsCard": false,
+    "infoLinkId": null,
+    "liturgyHoursLinkId": null,
+    "testGroupId": null
+  },
+  "contentLastEdited": "2026-09-22T01:50:23.181Z",
+  "masterSections": [
+    {
+      "id": "sm-5d1278",
+      "name": "Dios",
+      "homeCard": {
+        "title": "Dios",
+        "subtitle": "Quién es y cómo se revela",
+        "image": "",
+        "icon": "consagracion",
+        "design": "MA"
+      },
+      "homePresentation": "hero",
+      "portadaDesign": "A",
+      "cardDesign": "B",
+      "quotes": [],
+      "legacyTree": true
+    },
+    {
+      "id": "sm-c84930",
+      "name": "Cristo",
+      "homeCard": {
+        "title": "Cristo",
+        "subtitle": "El Verbo hecho carne",
+        "image": "",
+        "icon": "consagracion",
+        "design": "MA"
+      },
+      "homePresentation": "hero",
+      "portadaDesign": "A",
+      "cardDesign": "B",
+      "quotes": [],
+      "sections": []
+    },
+    {
+      "id": "sm-472a2c",
+      "name": "La Iglesia",
+      "homeCard": {
+        "title": "La Iglesia",
+        "subtitle": "Una, santa, católica y apostólica",
+        "image": "",
+        "icon": "consagracion",
+        "design": "MA"
+      },
+      "homePresentation": "hero",
+      "portadaDesign": "A",
+      "cardDesign": "B",
+      "quotes": [],
+      "sections": []
+    },
+    {
+      "id": "sm-9fb6cc",
+      "name": "El Hombre",
+      "homeCard": {
+        "title": "El Hombre",
+        "subtitle": "Creado a imagen de Dios",
+        "image": "",
+        "icon": "consagracion",
+        "design": "MA"
+      },
+      "homePresentation": "hero",
+      "portadaDesign": "A",
+      "cardDesign": "B",
+      "quotes": [],
+      "sections": []
+    }
+  ],
+  "homeLayout": [
+    {
+      "type": "hero",
+      "smId": "sm-5d1278"
+    },
+    {
+      "type": "hero",
+      "smId": "sm-c84930"
+    },
+    {
+      "type": "hero",
+      "smId": "sm-472a2c"
+    },
+    {
+      "type": "hero",
+      "smId": "sm-9fb6cc"
+    },
+    {
+      "type": "widget",
+      "kind": "badges"
+    }
+  ]
+}
