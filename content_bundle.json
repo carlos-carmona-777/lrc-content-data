@@ -7519,7 +7519,7 @@
             },
             {
               "type": "text",
-              "value": "Una explicación antigua, que recoge San Agustín, une esa fecha con el 25 de marzo: se creía que Jesús fue concebido el mismo día del año en que murió, y nueve meses después del 25 de marzo es el 25 de diciembre (cfr. _De Trinitate_ IV,5,9). La noticia más antigua de la fiesta en Roma está en un calendario del año 354, que recoge una lista compuesta probablemente hacia el 336: «El 25 de diciembre nació Cristo en Belén de Judea»."
+              "value": "Una explicación antigua une esa fecha con el 25 de marzo. Se creía que Jesús fue concebido el mismo día del año en que murió, y nueve meses después del 25 de marzo es el 25 de diciembre. Así lo recoge San Agustín (cfr. _De Trinitate_ IV,5,9). La noticia más antigua de la fiesta en Roma está en un calendario del año 354, que recoge una lista compuesta probablemente hacia el 336: «El 25 de diciembre nació Cristo en Belén de Judea»."
             },
             {
               "type": "heading",
@@ -7542,7 +7542,7 @@
               "type": "popover",
               "icon": "❓",
               "title": "Duda frecuente: ¿Entonces la Navidad es una fiesta pagana?",
-              "text": "No. Lo que se celebra en Navidad no viene de ningún culto romano: es el nacimiento de Jesús, que cuentan los Evangelios. Y la fecha del 25 de diciembre aparece en autores cristianos antes de que la fiesta se fijara en Roma. Que coincidiera con una celebración del sol sirvió para anunciar algo nuevo: la luz que la gente buscaba en el cielo tiene un rostro. Los historiadores discuten cuánto pesó esa coincidencia y cuánto el cálculo cristiano desde el 25 de marzo. En cualquier caso, la Iglesia no adoptó el culto al sol: anunció a Cristo como la luz verdadera."
+              "text": "No. Lo que se celebra en Navidad es el nacimiento de Jesús, que cuentan los Evangelios, y no un culto romano. La fecha sí coincidió con una celebración romana del sol, pero el 25 de diciembre aparece en autores cristianos antes de que la fiesta se fijara en Roma. Esa coincidencia sirvió para anunciar algo nuevo: la luz que la gente buscaba en el cielo tiene un rostro. Los historiadores discuten cuánto pesó esa coincidencia y cuánto el cálculo cristiano desde el 25 de marzo. En cualquier caso, la Iglesia no adoptó el culto al sol: anunció a Cristo como la luz verdadera."
             },
             {
               "type": "heading",
@@ -7595,7 +7595,7 @@
             {
               "type": "brief",
               "label": "En breve",
-              "value": "Eran sabios de Oriente, no judíos, que estudiaban el cielo y buscaban la verdad. Vieron una estrella, entendieron que anunciaba el nacimiento de un rey y se pusieron en camino hasta encontrarlo en Belén. El Evangelio no dice que fueran tres ni que fueran reyes: eso lo añadió la tradición. Lo que sí dice es lo más importante: fueron los primeros de fuera de Israel en adorar a Jesús. En ellos estamos todos los pueblos."
+              "value": "Eran sabios de Oriente, no judíos, que estudiaban el cielo y buscaban la verdad. Vieron una estrella, entendieron que anunciaba el nacimiento de un rey y se pusieron en camino hasta encontrarlo en Belén. El Evangelio no dice que fueran tres ni que fueran reyes: eso lo añadió la tradición. Lo que sí dice es lo más importante. Los magos fueron los primeros de fuera de Israel en adorar a Jesús. En ellos estamos todos los pueblos."
             },
             {
               "type": "pullquote",
@@ -7664,7 +7664,7 @@
             },
             {
               "type": "text",
-              "value": "Desde los primeros siglos, los Padres de la Iglesia vieron en los tres regalos una confesión de fe. San Ireneo, en el siglo II, ya lo explicaba: el oro se ofrece a un rey; el incienso, a Dios; la mirra, que servía para ungir a los difuntos, al hombre que iba a morir por todos (cfr. _Adversus haereses_ III,9,2). Sea cual fuera la intención de los magos, la Iglesia ha leído en sus regalos quién es ese niño: rey, Dios y hombre verdadero."
+              "value": "Desde los primeros siglos, los Padres de la Iglesia vieron en los tres regalos una confesión de fe. San Ireneo, en el siglo II, ya lo explicaba: el oro se ofrece a un rey; el incienso, a Dios; la mirra, que servía para ungir a los difuntos, al hombre que iba a morir por todos (cfr. _Adversus haereses_ III,9,2). No sabemos con qué intención los ofrecieron los magos. La Iglesia ha leído en sus regalos quién es ese niño: rey, Dios y hombre verdadero."
             },
             {
               "type": "heading",
@@ -10099,7 +10099,7 @@
           {
             "id": "q2",
             "type": "truefalse",
-            "prompt": "Al preguntar «¿cómo será esto?», María dudó del anuncio, igual que Zacarías.",
+            "prompt": "Al preguntar «¿cómo será eso?», María dudó del anuncio, igual que Zacarías.",
             "answer": false,
             "explanation": "María no pide pruebas ni pone en duda el anuncio: no pide una señal que le garantice que es verdad, sino que pregunta cómo sucederá lo que Dios le anuncia.",
             "source": ""
@@ -10142,7 +10142,7 @@
             "type": "truefalse",
             "prompt": "La Navidad es una fiesta pagana a la que solo se le cambió el nombre.",
             "answer": false,
-            "explanation": "Lo que se celebra en Navidad no viene de ningún culto romano: es el nacimiento de Jesús, que cuentan los Evangelios.",
+            "explanation": "Lo que se celebra en Navidad es el nacimiento de Jesús, que cuentan los Evangelios, y no un culto romano. La fecha sí coincidió con una celebración romana del sol, pero el 25 de diciembre aparece en autores cristianos antes de que la fiesta se fijara en Roma.",
             "source": ""
           },
           {
@@ -10156,7 +10156,7 @@
               "Del 24 de junio, nacimiento de Juan Bautista"
             ],
             "answer": 1,
-            "explanation": "se creía que Jesús fue concebido el mismo día del año en que murió, y nueve meses después del 25 de marzo es el 25 de diciembre",
+            "explanation": "Se creía que Jesús fue concebido el mismo día del año en que murió, y nueve meses después del 25 de marzo es el 25 de diciembre.",
             "source": "San Agustín, De Trinitate IV,5,9"
           }
         ]
@@ -10183,7 +10183,7 @@
             "type": "truefalse",
             "prompt": "Los Magos fueron los primeros de fuera de Israel en adorar a Jesús.",
             "answer": true,
-            "explanation": "fueron los primeros de fuera de Israel en adorar a Jesús.",
+            "explanation": "Los magos fueron los primeros de fuera de Israel en adorar a Jesús.",
             "source": ""
           },
           {
@@ -10192,12 +10192,12 @@
             "prompt": "¿Qué ha leído la Iglesia en el oro, el incienso y la mirra?",
             "options": [
               "Quién es ese niño: rey, Dios y hombre verdadero",
-              "Las tres virtudes: fe, esperanza y caridad",
-              "Las tres partes del mundo conocido",
+              "Un tributo que Herodes les mandó llevar",
+              "Una costumbre con todo recién nacido",
               "Lo que la Sagrada Familia necesitaba para el viaje"
             ],
             "answer": 0,
-            "explanation": "la Iglesia ha leído en sus regalos quién es ese niño: rey, Dios y hombre verdadero.",
+            "explanation": "La Iglesia ha leído en sus regalos quién es ese niño: rey, Dios y hombre verdadero.",
             "source": "San Ireneo, Adversus haereses III,9,2"
           }
         ]
@@ -10397,7 +10397,7 @@
             "x": 71,
             "y": 11,
             "name": "La paloma",
-            "truth": "«El Espíritu Santo vendrá sobre ti». Lo que empieza en María es obra de Dios, no de los hombres.",
+            "truth": "«El Espíritu Santo vendrá sobre ti» (Lc 1,35). Lo que empieza en María es obra de Dios, no de los hombres.",
             "articleId": "quien-es-el-espiritu-santo"
           },
           {
@@ -10405,7 +10405,7 @@
             "x": 78,
             "y": 45,
             "name": "Los brazos cruzados",
-            "truth": "Es su respuesta: «Hágase en mí según tu palabra». No es resignación: se fía de Dios sin ver todo el camino.",
+            "truth": "Es su respuesta: «Hágase en mí según tu palabra» (Lc 1,38). No es resignación: se fía de Dios sin ver todo el camino.",
             "articleId": "por-que-honramos-a-maria"
           },
           {
@@ -10429,7 +10429,7 @@
             "x": 8,
             "y": 19,
             "name": "Adán y Eva",
-            "truth": "Al fondo salen del paraíso. Lo que se perdió por una desobediencia empieza a repararse con la obediencia de María.",
+            "truth": "Al fondo salen del paraíso. A la desobediencia de Eva responde la obediencia de María; la de Cristo, hasta la cruz, nos salvará.",
             "articleId": "por-que-jesus-dio-su-vida"
           },
           {
@@ -10437,8 +10437,8 @@
             "x": 50,
             "y": 94.5,
             "name": "Lo que vino después",
-            "truth": "Abajo, en pequeño, sigue la historia: aquí, los Magos ante el Niño. Todo empezó en Nazaret, nueve meses antes de Belén.",
-            "articleId": "que-celebramos-en-navidad"
+            "truth": "Abajo, en pequeño, sigue la historia: aquí, los Magos ante el Niño. Lo que empezó en secreto en Nazaret acaba atrayendo a los pueblos de lejos.",
+            "articleId": "quienes-eran-los-magos"
           }
         ]
       },
@@ -10478,7 +10478,7 @@
             "x": 23,
             "y": 61,
             "name": "La mano del Niño",
-            "truth": "Ellos traen regalos, pero el regalo es él. Jesús no vino a traernos cosas: nos trajo a Dios mismo.",
+            "truth": "El Niño apoya la mano en la cabeza del anciano. Ellos traen regalos, pero el regalo es él: Jesús no vino a traernos cosas, nos trajo a Dios mismo.",
             "articleId": "que-nos-trajo-jesus"
           },
           {

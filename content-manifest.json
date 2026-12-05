@@ -1,12 +1,12 @@
 {
-  "contentVersion": 16,
+  "contentVersion": 17,
   "minSchema": 1,
   "generatedAt": "2026-12-05",
   "baseUrl": "https://github.com/carlos-carmona-777/lrc-content-data/releases/latest/download/",
   "bundle": {
     "file": "content_bundle.json",
-    "bytes": 725109,
-    "sha256": "c0ec2ce51f132266adba3af833c0485e264517b0836b46c6a99b50965b3b505e"
+    "bytes": 725409,
+    "sha256": "097be6f5078b85111549a49082f64932b8a952c97f444f57bcfd53c5082b0e02"
   },
   "images": [
     {
