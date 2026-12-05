@@ -1,13 +1,359 @@
 {
-  "contentVersion": 1,
+  "contentVersion": 15,
   "minSchema": 1,
-  "generatedAt": "2026-09-23",
+  "generatedAt": "2026-12-05",
   "baseUrl": "https://github.com/carlos-carmona-777/lrc-content-data/releases/latest/download/",
   "bundle": {
     "file": "content_bundle.json",
-    "bytes": 2799,
-    "sha256": "aa3b02d0253b9ba837c9e9ac91f855c18099f7eb33d8c4f6df48bdee30fbebc0"
+    "bytes": 724483,
+    "sha256": "5e6d0f2a4186e06632b3ab911755025a5227b84efcef65a813bc4928e2580711"
   },
-  "images": [],
+  "images": [
+    {
+      "file": "OTRAS_APPS_AUREA.png",
+      "bytes": 98433,
+      "sha256": "aef5032b35b10a743aa14aadf94a4ef3183c21f6779aa50b3d25b722697c7451"
+    },
+    {
+      "file": "OTRAS_APPS_LME.png",
+      "bytes": 76170,
+      "sha256": "286f607c83e1567978ba7f0d59ba9e7f23d553705b9c9935a61d6d58598d658b"
+    },
+    {
+      "file": "OTRAS_APPS_SANTOCAST.png",
+      "bytes": 129973,
+      "sha256": "c554280d7d2e8ddcb5d9629da75bec88ad7776ae70d6a8032ef6c2de6d6b431b"
+    },
+    {
+      "file": "contempla-adoracion-magos.jpg",
+      "bytes": 2040029,
+      "sha256": "958fbf93d9922c716a4ccfe5e299eff81f0247cfc02dfa5307fc69345d037ea9"
+    },
+    {
+      "file": "contempla-adoracion-pastores.jpg",
+      "bytes": 1580927,
+      "sha256": "84d8653841ce2bc369583ebba9960c2becc6bab4933ccf1cb9327693c8df41e3"
+    },
+    {
+      "file": "contempla-anunciacion-valdarno.jpg",
+      "bytes": 1242428,
+      "sha256": "ecce9ded903d2a5029025842e1b37bc6e6481aa889103cf542216be8e479bb3c"
+    },
+    {
+      "file": "contempla-disputa.jpg",
+      "bytes": 3215639,
+      "sha256": "0f76504115dd1cfaa311c84c2a4b820e687b589e5f34563988cb17f42e228565"
+    },
+    {
+      "file": "contempla-hijo-prodigo.jpg",
+      "bytes": 4366471,
+      "sha256": "778549f1becdfb522de0e230189244c2b152d28dba9dfc15f111bbacd0d4a477"
+    },
+    {
+      "file": "cristo-deesis-santa-sofia.jpg",
+      "bytes": 1079380,
+      "sha256": "39d7d4c87b91372ec2e46777cff129fb2f0e03c8ec4c419a91788e78395d2aa4"
+    },
+    {
+      "file": "iglesia-theotokos-santa-sofia.jpg",
+      "bytes": 446555,
+      "sha256": "0169031b35829feec2ef30f2760666a5e4f6344253562ddedb22e785c81aa518"
+    },
+    {
+      "file": "info-piscina-betesda.jpg",
+      "bytes": 136047,
+      "sha256": "91dd0bf57d41cc0a54002c28f8e08effd7f31bbd5631a5081229e0e5f6b41fd5"
+    },
+    {
+      "file": "n01-honthorst-adoracion-pastores.jpg",
+      "bytes": 203890,
+      "sha256": "d2917337f05d449d9361191fc46b1d9b3e3fddd41457a712646d21b9e420222a"
+    },
+    {
+      "file": "n02-fra-angelico-anunciacion-valdarno.jpg",
+      "bytes": 234671,
+      "sha256": "fd1b196e180aea1aaf5f24a7805d24e0b2fdc09cb73ebeae35a1a39285d10c7a"
+    },
+    {
+      "file": "n03-bruegel-censo-belen.jpg",
+      "bytes": 339451,
+      "sha256": "2bf04f0ad7e403b1f839e77f6b7219c7cfb59b60b136af64d14c06dd82f19a65"
+    },
+    {
+      "file": "n04-gentile-adoracion-magos.jpg",
+      "bytes": 473830,
+      "sha256": "71f6cce6055712a03098081e5c3e588d07e557ae1140d7b1f7644b0d7b34e746"
+    },
+    {
+      "file": "navidad-lotto-natividad.jpg",
+      "bytes": 313592,
+      "sha256": "14378ea8268e103d8245769c06845f64c30bfc55f249b70731b6e58d9e531acb"
+    },
+    {
+      "file": "navidad-martorana-mosaico.jpg",
+      "bytes": 139617,
+      "sha256": "eea445da9c0abd3e242b004b85b18f915ea507cf23c02482cfc542b3a0234438"
+    },
+    {
+      "file": "oracion-orante-murano.jpg",
+      "bytes": 584074,
+      "sha256": "5a226ec74d88942a5f8797c434064e047155ad724cb3b130a0ed864065ea75fb"
+    },
+    {
+      "file": "p01-sermon-smetham.jpg",
+      "bytes": 277615,
+      "sha256": "c5a65b50f2888026fcf63a606984897cf7ad443a8859e5399b7f38570c28c1d4"
+    },
+    {
+      "file": "p02-rafael-encargo-a-pedro.jpg",
+      "bytes": 286739,
+      "sha256": "90ed45059d38983105530623aab3112a9bf18deab538fcf3b952c6aeb87701bd"
+    },
+    {
+      "file": "p03-murillo-hijo-prodigo.jpg",
+      "bytes": 246379,
+      "sha256": "2e7a2c9d557ac6231b809936482d7571232c04e7a1d905b25af2c26794361c63"
+    },
+    {
+      "file": "p04-juanes-ultima-cena.jpg",
+      "bytes": 169953,
+      "sha256": "215611e292a18d495561dd3c5777e63c3226f88435dcc105d8a2a21721cd1f8a"
+    },
+    {
+      "file": "p05-caravaggio-emaus.jpg",
+      "bytes": 196103,
+      "sha256": "24da61dc5ac8dd1e89e14075d91840a86634663850c844323711f5aef0767abc"
+    },
+    {
+      "file": "p06-delacroix-tempestad.jpg",
+      "bytes": 436160,
+      "sha256": "bf314097938782770975bee9158614dd66e21a65316da4281d815825c20f0104"
+    },
+    {
+      "file": "p07-velazquez-san-juan-patmos.jpg",
+      "bytes": 237265,
+      "sha256": "8da4a828f43b4363649e9a88e48cee9d935bcde8fab1d83a46b3f596b1c27bc9"
+    },
+    {
+      "file": "p08-velazquez-cristo-crucificado.jpg",
+      "bytes": 258307,
+      "sha256": "d1f25e8ce8bbd0148ebcc126ffa753d2e76dcdff5ff9051bf50df25bc3da5136"
+    },
+    {
+      "file": "p09-hofmann-joven-rico.jpg",
+      "bytes": 278284,
+      "sha256": "abe0a90771728dbb21f329d8b29aae4f76a07d56ff69798b35928805d81406cf"
+    },
+    {
+      "file": "p10-rembrandt-ascension.jpg",
+      "bytes": 210647,
+      "sha256": "9477ec20a1f26ef53fa2d02bf45ab39160cf5c66afa24fb58017a5c8fc98b1d1"
+    },
+    {
+      "file": "p11-jesus-en-el-templo.jpg",
+      "bytes": 324772,
+      "sha256": "6f8b2e89898655980e429f9cb179d9a7853283360d0c484061b0be05b3d371f5"
+    },
+    {
+      "file": "pa01-jesus-toca-al-enfermo.jpg",
+      "bytes": 299116,
+      "sha256": "ccccecfa3a3db611ea8cf11e75fd9d8ca831d30a13af9e2ea41aaf4eff355325"
+    },
+    {
+      "file": "pa02-unsplash-mujer-sonriente.jpg",
+      "bytes": 183642,
+      "sha256": "eac870cf895a4687e98c0485b4d9d06c27e62f944f26b2188d2a49cb8d2a5dbe"
+    },
+    {
+      "file": "pa03-armitage-vocacion-santiago-y-juan.jpg",
+      "bytes": 57403,
+      "sha256": "78c52399fbb43f3d28cb2d53d6602c745c67c2ec980589cb78bfd4e04fcc49a0"
+    },
+    {
+      "file": "pa04-repin-job-y-sus-amigos.jpg",
+      "bytes": 240775,
+      "sha256": "e4a049c128c9d5ac422ca8681b48ba7b06c11b5f3977235c2ca60a1d36ed6123"
+    },
+    {
+      "file": "pa05-greco-trinidad.jpg",
+      "bytes": 514539,
+      "sha256": "9c7311a625dd4e391086351268d3c8db32f956760d171dd8682804c8c9f7bbbe"
+    },
+    {
+      "file": "pa06-unsplash-colibri.jpg",
+      "bytes": 107109,
+      "sha256": "33a2dee721352dd152f0f11b64429f76d9b2c74765b99e9605546ee6f033bc03"
+    },
+    {
+      "file": "pa07-rublev-trinidad.jpg",
+      "bytes": 631070,
+      "sha256": "189c04211780ae678d169c4710ef48f50bcafd1b8876355614cf98ba9decd211"
+    },
+    {
+      "file": "pa08-tintoretto-creacion-animales.jpg",
+      "bytes": 208645,
+      "sha256": "81657d72e9c00981c3204bb84848913c9a1aec7f001394953bede2693b9aed7c"
+    },
+    {
+      "file": "pa09-rembrandt-hijo-prodigo.jpg",
+      "bytes": 399473,
+      "sha256": "a9e765e7c48364d7098b45f70f599a54e6e4653f3fffc59e88a03283e181433f"
+    },
+    {
+      "file": "pa10-fetti-moises-zarza.jpg",
+      "bytes": 320533,
+      "sha256": "82a83cf46cdd57a2b4a7cc1e0dab11a114c3ba8e33b5ba19decc3b7e4862568a"
+    },
+    {
+      "file": "padre-hospitalidad-san-vitale.jpg",
+      "bytes": 444865,
+      "sha256": "98d116fea55ec7d6f6151887748bd7380e72c24a828e21e153ecbefb8ea32d53"
+    },
+    {
+      "file": "pi01-piero-bautismo.jpg",
+      "bytes": 374936,
+      "sha256": "c971580bbcc60143bd161803f6eb4d0321f453ba31dc890859783e0ec4a6ac46"
+    },
+    {
+      "file": "pi02-tiziano-pentecostes.jpg",
+      "bytes": 217361,
+      "sha256": "dcce5d6538ceea2f492baba2ade84862c5bc9c67968b3f33147307f9b51e23e5"
+    },
+    {
+      "file": "pi03-mosaico-san-clemente.jpg",
+      "bytes": 627898,
+      "sha256": "f87bc50c7a7c781d308fbc7ddaf8d3f4b614c2788357fb6a52628e38b02de1ab"
+    },
+    {
+      "file": "pi04-rubens-llaves-pedro.jpg",
+      "bytes": 246805,
+      "sha256": "739e833a077e56df4ba645f5f3bdb163598e00e332b885dded51f3fa93be5eb5"
+    },
+    {
+      "file": "pi05-giotto-beso-judas.jpg",
+      "bytes": 495693,
+      "sha256": "2bc4bebe2335bc47985b4c411dc59e02aebbb913a555bdea19c9c39783f78a3b"
+    },
+    {
+      "file": "pi06-greco-cura-al-ciego.jpg",
+      "bytes": 461469,
+      "sha256": "23576d26520e1367c297394299688b508d86aae2e0eababd74b0029d4869f0a5"
+    },
+    {
+      "file": "pi07-poussin-bautismo.jpg",
+      "bytes": 230857,
+      "sha256": "66865726afa77122e78934a9c07358f1aa7458153949d6e51ab3870bca5e9999"
+    },
+    {
+      "file": "pi08-juanes-salvador-eucaristia.jpg",
+      "bytes": 224315,
+      "sha256": "5583beab4ba94e62052cba6632c65486237db732d7397cb5092ccdef74de3468"
+    },
+    {
+      "file": "pi09-lotto-mujer-adultera.jpg",
+      "bytes": 296802,
+      "sha256": "a61b1948ef2b25ec242e0743a73406cf0d27bb5a6cf168394e9fef597da0923d"
+    },
+    {
+      "file": "pi10-madox-brown-lavatorio.jpg",
+      "bytes": 338636,
+      "sha256": "929222092e9d2ffa0b52eeae43cf83941eba9993a89e9924c383d28f92162d58"
+    },
+    {
+      "file": "pi11-rafael-madonna-granduca.jpg",
+      "bytes": 282840,
+      "sha256": "d6de89570716673f9c343ba98a3c686bb90f8e687d3b05e0937c1fc232bca5bc"
+    },
+    {
+      "file": "pi12-rafael-disputa.jpg",
+      "bytes": 311262,
+      "sha256": "3b65ac64731fd53fd0d5243726f8709a909059141ba9519c794d6c3fdc71ce98"
+    },
+    {
+      "file": "pi13-greco-conde-orgaz.jpg",
+      "bytes": 361132,
+      "sha256": "edaae4056cfd92939f291bd4fbdea3bf63e817990b3f0a0fa0a4352e811a4410"
+    },
+    {
+      "file": "pi14-giovanni-di-paolo-paraiso.jpg",
+      "bytes": 510349,
+      "sha256": "fc09512a41a676208cb96857df729ceb57e265304bc473d55de9288498b82255"
+    },
+    {
+      "file": "pi15-vignali-san-miguel-purgatorio.jpg",
+      "bytes": 285006,
+      "sha256": "c7647251b8abe115287ab46108ce2f772cbd2bfd82d638a1748ef8093a27e818"
+    },
+    {
+      "file": "pi16-duccio-tentacion-monte.jpg",
+      "bytes": 370274,
+      "sha256": "474797dbb637ac3886b3f1df408ef8617062e45bfa73fd39b6ca3419255b46af"
+    },
+    {
+      "file": "po01-vermeer-marta-y-maria.jpg",
+      "bytes": 265908,
+      "sha256": "d73178664a5f5860f8cf6754c6d280e671253fbef8e34673a67e06da0a6b02d2"
+    },
+    {
+      "file": "po02-bloch-getsemani.jpg",
+      "bytes": 143250,
+      "sha256": "d0233bef51d3e79628323fe47ba7eb846f1bb81168126d427a1c075668dcd214"
+    },
+    {
+      "file": "po03-rosselli-sermon-monte.jpg",
+      "bytes": 173396,
+      "sha256": "97d4e30422b5b8759c215f04a6b75c57d65cf25d3ca7b4b9d4fdfd76f64d96e1"
+    },
+    {
+      "file": "po04-carracci-cananea.jpg",
+      "bytes": 411432,
+      "sha256": "6acc25cfc7b38bbf495ccaa811c8e35f26d0c2da4d8d59e349ff69aeaafc3cdc"
+    },
+    {
+      "file": "po05-greco-oracion-huerto.jpg",
+      "bytes": 433417,
+      "sha256": "34c2b7fe19f75799c62c4b24cc73e6b90c100b63be455c9b47905ccee93058ac"
+    },
+    {
+      "file": "po06-caravaggio-san-francisco-oracion.jpg",
+      "bytes": 315490,
+      "sha256": "2d21c968d659f0a6d7d97243dea497de2f4dafd916dc2fc8edb91268d78be5f9"
+    },
+    {
+      "file": "po07-millais-victoria-senor.jpg",
+      "bytes": 296907,
+      "sha256": "808d828649868d765b2a2ebd5e60a142b02ce36d9adb4c08e5ae470c87de4fea"
+    },
+    {
+      "file": "po08-mosaico-buen-pastor.jpg",
+      "bytes": 777298,
+      "sha256": "72da72bf712d5f8fea7de6e7ac03d17688bb77a740b57ba8b113db2bbbfe305c"
+    },
+    {
+      "file": "po09-fra-angelico-anunciacion.jpg",
+      "bytes": 481452,
+      "sha256": "20dd7a9355126b674d05934a82bc4c537c88fc7182167158877efa11ffb0709f"
+    },
+    {
+      "file": "po10-zurbaran-san-francisco.jpg",
+      "bytes": 165033,
+      "sha256": "a71582045934a949847673c17e9f6b27386c321cc06a10697ef9473c70bbc75d"
+    },
+    {
+      "file": "po11-murillo-virgen-rosario.jpg",
+      "bytes": 288963,
+      "sha256": "08492ffb41f9b6b75e9a069b40b8b4d9bdd6ee6bd29f120f5708ba6a518f86c2"
+    },
+    {
+      "file": "po12-fra-angelico-comunion.jpg",
+      "bytes": 302270,
+      "sha256": "573c92b2d88edcbffa371ae79c77fca4c0c2b3e1fe5a6c59770d87737fa83e16"
+    },
+    {
+      "file": "vida-lavatorio-hosios-loukas.jpg",
+      "bytes": 470306,
+      "sha256": "de07f876cf44615ae05f851e2717fa2cdff6dd5a0bef3ce5f3eb99e18d06d78a"
+    }
+  ],
   "dataFiles": []
 }
