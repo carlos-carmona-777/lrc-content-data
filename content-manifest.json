@@ -1,12 +1,12 @@
 {
-  "contentVersion": 15,
+  "contentVersion": 16,
   "minSchema": 1,
   "generatedAt": "2026-12-05",
   "baseUrl": "https://github.com/carlos-carmona-777/lrc-content-data/releases/latest/download/",
   "bundle": {
     "file": "content_bundle.json",
-    "bytes": 724483,
-    "sha256": "5e6d0f2a4186e06632b3ab911755025a5227b84efcef65a813bc4928e2580711"
+    "bytes": 725109,
+    "sha256": "c0ec2ce51f132266adba3af833c0485e264517b0836b46c6a99b50965b3b505e"
   },
   "images": [
     {
@@ -90,9 +90,9 @@
       "sha256": "14378ea8268e103d8245769c06845f64c30bfc55f249b70731b6e58d9e531acb"
     },
     {
-      "file": "navidad-martorana-mosaico.jpg",
-      "bytes": 139617,
-      "sha256": "eea445da9c0abd3e242b004b85b18f915ea507cf23c02482cfc542b3a0234438"
+      "file": "navidad-martorana-natividad.jpg",
+      "bytes": 563772,
+      "sha256": "863ff883165c04dac4fc3edb27384a74e1e3135497eaaac922ab475138e0c7c2"
     },
     {
       "file": "oracion-orante-murano.jpg",
