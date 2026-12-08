@@ -1560,7 +1560,7 @@
     "liturgyHoursLinkId": null,
     "testGroupId": null
   },
-  "contentLastEdited": "2026-12-05T14:51:54.031Z",
+  "contentLastEdited": "2026-12-05T17:35:35.607Z",
   "masterSections": [
     {
       "id": "sm-c84930",
@@ -7826,7 +7826,7 @@
             },
             {
               "type": "text",
-              "value": "**Diseño:** Carlos Carmona\n\n_Imagen: Palma el Joven, «Curación del paralítico en la piscina de Betesda»._"
+              "value": "**Diseño:** Carlos Carmona\n\n_Imagen: Palma el Joven, «Curación del paralítico en la piscina de Betesda»._\n\n_Imagen de la sección Oración: Virgen orante, mosaico del ábside de Santa María y San Donato (Murano). Fotografía de Maspez, recortada, tomada de Wikimedia Commons; licencia CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)._"
             }
           ]
         }
@@ -10212,6 +10212,12 @@
         "meta": "Rafael · 1509–1510 · Estancias Vaticanas",
         "intro": "Cielo y tierra unidos por una sola línea: del Padre a la Hostia.",
         "image": "contempla-disputa.jpg",
+        "tags": [
+          "Eucaristía",
+          "Trinidad",
+          "María",
+          "Iglesia y santos"
+        ],
         "points": [
           {
             "id": "padre",
@@ -10277,6 +10283,9 @@
         "meta": "Rembrandt · hacia 1668 · Museo del Hermitage",
         "intro": "Un abrazo en penumbra que resume cómo es el Padre.",
         "image": "contempla-hijo-prodigo.jpg",
+        "tags": [
+          "Misericordia"
+        ],
         "points": [
           {
             "id": "ojos",
@@ -10326,6 +10335,11 @@
         "meta": "Gerard van Honthorst · 1622 · Museo Wallraf-Richartz, Colonia",
         "intro": "No hay vela ni lámpara: toda la luz del cuadro sale de un recién nacido.",
         "image": "contempla-adoracion-pastores.jpg",
+        "tags": [
+          "Navidad",
+          "Encarnación",
+          "María"
+        ],
         "points": [
           {
             "id": "nino",
@@ -10383,6 +10397,10 @@
         "meta": "Fra Angelico · hacia 1430-1432 · San Giovanni Valdarno · Foto: Sailko, CC BY-SA 4.0",
         "intro": "Un ángel se inclina ante una muchacha de Nazaret, y Dios espera su respuesta.",
         "image": "contempla-anunciacion-valdarno.jpg",
+        "tags": [
+          "Encarnación",
+          "María"
+        ],
         "points": [
           {
             "id": "angel",
@@ -10448,6 +10466,10 @@
         "meta": "Gentile da Fabriano · 1423 · Galería de los Uffizi, Florencia (detalle)",
         "intro": "Un cortejo cubierto de oro termina de rodillas ante un niño.",
         "image": "contempla-adoracion-magos.jpg",
+        "tags": [
+          "Navidad",
+          "Encarnación"
+        ],
         "points": [
           {
             "id": "estrella",
