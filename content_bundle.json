@@ -1652,7 +1652,15 @@
     "imageBlockParallax": true,
     "imgSliderTextAnimation": "slideUpFade",
     "shareAppText": "Descubre Las Respuestas Católicas: respuestas claras a las preguntas de la fe católica. https://app.lasrespuestascatolicas.com",
-    "contactUrl": "https://losareopagos.com/#contacto",
+    "contactUrl": "https://losareopagos.com/contacto/",
+    "contactUrls": {
+      "en": "https://losareopagos.com/en/contact/",
+      "fr": "https://losareopagos.com/fr/contact/",
+      "it": "https://losareopagos.com/it/contatti/",
+      "ja": "https://losareopagos.com/ja/contact/",
+      "ko": "https://losareopagos.com/ko/contact/",
+      "pt": "https://losareopagos.com/pt-br/contato/"
+    },
     "otherApps": {
       "apps": [
         {
