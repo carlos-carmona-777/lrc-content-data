@@ -1796,7 +1796,7 @@
     "liturgyHoursLinkId": null,
     "testGroupId": null
   },
-  "contentLastEdited": "2026-12-27T14:31:50.040Z",
+  "contentLastEdited": "2026-12-29T14:59:43.516Z",
   "masterSections": [
     {
       "id": "sm-c84930",
@@ -5345,7 +5345,7 @@
             },
             {
               "type": "text",
-              "value": "_To explore the Mass part by part, try the app The Mass, Explained._"
+              "value": "_To explore the Mass part by part, try the app The Mass, Explained (in Spanish only)._"
             },
             {
               "type": "button",
@@ -7664,7 +7664,7 @@
             },
             {
               "type": "text",
-              "value": "_To explore the Mass part by part, try the app The Mass, Explained._"
+              "value": "_To explore the Mass part by part, try the app The Mass, Explained (in Spanish only)._"
             },
             {
               "type": "button",
@@ -8346,7 +8346,7 @@
               "type": "button",
               "label": "Contact me",
               "dest": "url",
-              "value": "https://losareopagos.com/#contacto",
+              "value": "https://losareopagos.com/en/contact/",
               "style": "solid",
               "align": "left"
             },

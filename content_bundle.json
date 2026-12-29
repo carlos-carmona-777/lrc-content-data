@@ -3747,7 +3747,7 @@
             },
             {
               "type": "text",
-              "value": "El salmo lo resume así: «No nos trata como merecen nuestros pecados, ni nos paga según nuestras culpas. [...] Como un padre siente ternura por sus hijos, siente el Señor ternura por los que lo temen» (Sal 103,10.13). Esa es la verdad sobre el Padre que Jesús vino a mostrarnos. Escúchalo a Él mismo, por boca del profeta: «Aunque los montes cambiasen y vacilaran las colinas, no cambiaría mi amor, ni vacilaría mi alianza de paz —dice el Señor que te quiere—» (Is 54,10).&#32;"
+              "value": "El salmo lo resume así: «No nos trata como merecen nuestros pecados, ni nos paga según nuestras culpas. [...] Como un padre siente ternura por sus hijos, siente el Señor ternura por los que lo temen» (Sal 103,10.13). Esa es la verdad sobre el Padre que Jesús vino a mostrarnos. Escúchalo a Él mismo, por boca del profeta: «Aunque los montes cambiasen y vacilaran las colinas, no cambiaría mi amor, ni vacilaría mi alianza de paz —dice el Señor que te quiere—» (Is 54,10)."
             }
           ],
           "publishedAt": "2026-11-18"
@@ -4372,7 +4372,7 @@
             },
             {
               "type": "text",
-              "value": "Dios promete por el profeta: «Me buscaréis y me encontraréis, si me buscáis de todo corazón» (Jr 29,13). Tomás quiso ver para creer, y Jesús se lo concedió; pero llamó dichosos a los que vendrían después, a nosotros, que creemos sin haber visto (Jn 20,29).&#32;"
+              "value": "Dios promete por el profeta: «Me buscaréis y me encontraréis, si me buscáis de todo corazón» (Jr 29,13). Tomás quiso ver para creer, y Jesús se lo concedió; pero llamó dichosos a los que vendrían después, a nosotros, que creemos sin haber visto (Jn 20,29)."
             },
             {
               "type": "text",
@@ -8346,7 +8346,7 @@
               "type": "button",
               "label": "Contáctame",
               "dest": "url",
-              "value": "https://losareopagos.com/#contacto",
+              "value": "https://losareopagos.com/contacto/",
               "style": "solid",
               "align": "left"
             },

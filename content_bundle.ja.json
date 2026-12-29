@@ -1796,7 +1796,7 @@
     "liturgyHoursLinkId": null,
     "testGroupId": null
   },
-  "contentLastEdited": "2026-12-27T14:31:51.250Z",
+  "contentLastEdited": "2026-12-29T14:59:44.679Z",
   "masterSections": [
     {
       "id": "sm-c84930",
@@ -8346,7 +8346,7 @@
               "type": "button",
               "label": "連絡する",
               "dest": "url",
-              "value": "https://losareopagos.com/#contacto",
+              "value": "https://losareopagos.com/ja/contact/",
               "style": "solid",
               "align": "left"
             },

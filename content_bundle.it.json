@@ -1796,7 +1796,7 @@
     "liturgyHoursLinkId": null,
     "testGroupId": null
   },
-  "contentLastEdited": "2026-12-27T14:31:50.959Z",
+  "contentLastEdited": "2026-12-29T14:59:44.401Z",
   "masterSections": [
     {
       "id": "sm-c84930",
@@ -5345,7 +5345,7 @@
             },
             {
               "type": "text",
-              "value": "_Per conoscere la Messa parte per parte, c’è l’app La Misa Explicada._"
+              "value": "_Per conoscere la Messa parte per parte, c’è l’app La Misa Explicada (solo in spagnolo)._"
             },
             {
               "type": "button",
@@ -7664,7 +7664,7 @@
             },
             {
               "type": "text",
-              "value": "_Per conoscere la Messa parte per parte, c’è l’app La Misa Explicada._"
+              "value": "_Per conoscere la Messa parte per parte, c’è l’app La Misa Explicada (solo in spagnolo)._"
             },
             {
               "type": "button",
@@ -8346,7 +8346,7 @@
               "type": "button",
               "label": "Contattami",
               "dest": "url",
-              "value": "https://losareopagos.com/#contacto",
+              "value": "https://losareopagos.com/it/contatti/",
               "style": "solid",
               "align": "left"
             },
