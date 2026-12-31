@@ -1,12 +1,12 @@
 {
-  "contentVersion": 30,
+  "contentVersion": 33,
   "minSchema": 1,
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-31",
   "baseUrl": "https://github.com/carlos-carmona-777/lrc-content-data/releases/latest/download/",
   "bundle": {
     "file": "content_bundle.json",
-    "bytes": 805313,
-    "sha256": "4488675ed686ccd17212a3a111fa92ef56a5816e98a98341e4bf2c0523baa83e"
+    "bytes": 1162255,
+    "sha256": "17b44b4bbf537f3609d3c9d654b6801f28a117bbf234e3bebcba542d46d09f73"
   },
   "images": [
     {
@@ -45,9 +45,19 @@
       "sha256": "0f76504115dd1cfaa311c84c2a4b820e687b589e5f34563988cb17f42e228565"
     },
     {
+      "file": "contempla-escuela-atenas.jpg",
+      "bytes": 2753746,
+      "sha256": "e0176f26c911203ad19def8e789593a5adcc14db53f74f3d12682edfa54a5967"
+    },
+    {
       "file": "contempla-hijo-prodigo.jpg",
       "bytes": 4366471,
       "sha256": "778549f1becdfb522de0e230189244c2b152d28dba9dfc15f111bbacd0d4a477"
+    },
+    {
+      "file": "contempla-sermon-monte.jpg",
+      "bytes": 2335296,
+      "sha256": "f48aa52255ee4fc711c4c7a30d39ccaaf7ec6b702feacfefbcd6e778a89af127"
     },
     {
       "file": "cristo-deesis-santa-sofia.jpg",
@@ -348,6 +358,121 @@
       "file": "po12-fra-angelico-comunion.jpg",
       "bytes": 302270,
       "sha256": "573c92b2d88edcbffa371ae79c77fca4c0c2b3e1fe5a6c59770d87737fa83e16"
+    },
+    {
+      "file": "pv01-caravaggio-vocacion-san-mateo.jpg",
+      "bytes": 240033,
+      "sha256": "a9dd66b0a9ddcc00e8ad732e456b57b3a3932f200d178d427f4faf203aba78ca"
+    },
+    {
+      "file": "pv02-bloch-sermon-de-la-montana.jpg",
+      "bytes": 277081,
+      "sha256": "660768e5bc08e78f01755a57503b0e4540d1c7c68655ba464ed9dbdddd13c3f1"
+    },
+    {
+      "file": "pv03-dore-creacion-de-la-luz.jpg",
+      "bytes": 428003,
+      "sha256": "78d2b900cd9c913e81507a07ab38a847aa0b48b27319b72a45f3e2e859e1280b"
+    },
+    {
+      "file": "pv04-champaigne-buen-pastor.jpg",
+      "bytes": 371205,
+      "sha256": "6ca0fd5efd49c34573c1d37a4606c85641e4915e45bef07520723fc4a83d680f"
+    },
+    {
+      "file": "pv05-virtudes-cardinales.jpg",
+      "bytes": 367699,
+      "sha256": "5b1e222018a1129e9112cd3ecfd4c0460cc952237bfafd8d438d4146b31677bd"
+    },
+    {
+      "file": "pv06-champaigne-moises-tablas.jpg",
+      "bytes": 294026,
+      "sha256": "d47e0f92788bd2ef441a30eddade43c0d25ed6c5621d31035ac202758b5a4b3b"
+    },
+    {
+      "file": "pv07-sassoferrato-virgen-nino-abrazo.jpg",
+      "bytes": 359288,
+      "sha256": "b87ff39a446e2643e0b5bef59c6507e479d5a40890b032acad240683ec14c6b9"
+    },
+    {
+      "file": "pv08-murillo-sagrada-familia-pajarito.jpg",
+      "bytes": 305346,
+      "sha256": "d42f74f18c3703cc5a796d6df297b3edbcc5612d2006e43caed7b05c86c7aa3f"
+    },
+    {
+      "file": "pv09-murillo-betesda.jpg",
+      "bytes": 290269,
+      "sha256": "8a7c0e33ef1edf98b8a2359e4b324655ce2f99007ccb24841731700cdb4baa94"
+    },
+    {
+      "file": "pv10-kauffmann-samaritana.jpg",
+      "bytes": 205415,
+      "sha256": "c2c7b00689f6b8cac81aba7303c7c1d4d6e65cba79cb474b67250ddc93d48ca2"
+    },
+    {
+      "file": "pv11-rafael-desposorios.jpg",
+      "bytes": 347113,
+      "sha256": "2bbe6cc366cdb99e016dc84d9a86cbe3faa60bfb5caca36221057988d5f0e6e3"
+    },
+    {
+      "file": "pv12-dore-obolo-de-la-viuda.jpg",
+      "bytes": 604370,
+      "sha256": "a734ed77bcfccc6a796e71de93c8d0e417bacf9e19acee3d2db6542a7385c545"
+    },
+    {
+      "file": "pv13-munkacsy-cristo-ante-pilato.jpg",
+      "bytes": 357271,
+      "sha256": "e1e51847610385a13c4e2b32fff58502109061337ff2348e42df05c9c476271e"
+    },
+    {
+      "file": "pv14-rubens-tributo-de-la-moneda.jpg",
+      "bytes": 226071,
+      "sha256": "8b12abd3bd6abb1997a165ffab2b486781d849990045cec332690fcf575332d2"
+    },
+    {
+      "file": "pv15-van-gogh-lirios.jpg",
+      "bytes": 574386,
+      "sha256": "f4d0926229acc5f077f335e8b333b6b67ce22c5d189b52ab32d8c689f127d35a"
+    },
+    {
+      "file": "pv16-greco-lagrimas-de-san-pedro.jpg",
+      "bytes": 240329,
+      "sha256": "44994532ed842a4d61fb4bcbd30ca2c4f83a47a69faf0c81a4df00267513a80f"
+    },
+    {
+      "file": "v01-rafael-primer-motor.jpg",
+      "bytes": 317081,
+      "sha256": "a36960e50ff301e665439b7833b9c3b8a64dcb47eed6cdab1b123789524025e5"
+    },
+    {
+      "file": "v02-miguel-angel-creacion-adan.jpg",
+      "bytes": 299347,
+      "sha256": "3e8b0ca35862fc7f42b9fec43fb95d41bd079540c8eb954d468d8b9a3b347c40"
+    },
+    {
+      "file": "v03-dore-creacion-luz.jpg",
+      "bytes": 570353,
+      "sha256": "327b5bd6cb6f2b1446394598098b2d83c614903cb94c0c10f8d9e8ba490eb04f"
+    },
+    {
+      "file": "v04-champaigne-san-agustin.jpg",
+      "bytes": 295365,
+      "sha256": "11d27db0160e0e4e99ca286f33417a7e0c7163e0bad0d729d1eab84673dfe29e"
+    },
+    {
+      "file": "v05-dios-arquitecto.jpg",
+      "bytes": 444985,
+      "sha256": "5a53ef217d2506330e6fc3509c5378737cd16ac182145ce58740d9bf85edd39b"
+    },
+    {
+      "file": "vias-monreale-creacion-adan.jpg",
+      "bytes": 780023,
+      "sha256": "5c4d7405c18fe3e76ffc54fcbb5e72657fc9eef54556921c463159dc199ca291"
+    },
+    {
+      "file": "vias-zurbaran-apoteosis.jpg",
+      "bytes": 471381,
+      "sha256": "5101ac45b3bd07dd4a1c6d50b5f1a0f0bdb1da3343b6b3dc817162ce395cfe80"
     },
     {
       "file": "vida-lavatorio-hosios-loukas.jpg",
