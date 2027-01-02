@@ -1,12 +1,12 @@
 {
-  "contentVersion": 35,
+  "contentVersion": 36,
   "minSchema": 1,
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-02",
   "baseUrl": "https://github.com/carlos-carmona-777/lrc-content-data/releases/latest/download/",
   "bundle": {
     "file": "content_bundle.json",
-    "bytes": 1162253,
-    "sha256": "76ecbae36ea7248083ef39d69f5b993cc3aa18c13b3dd635b31f94f52e0f13d3"
+    "bytes": 1162782,
+    "sha256": "c0b70214139a8d96e0ac979c12530a0404b936c1fba2022c933ab9197756e6f5"
   },
   "images": [
     {
@@ -18,6 +18,11 @@
       "file": "OTRAS_APPS_LME.png",
       "bytes": 76170,
       "sha256": "286f607c83e1567978ba7f0d59ba9e7f23d553705b9c9935a61d6d58598d658b"
+    },
+    {
+      "file": "OTRAS_APPS_ORATIO.png",
+      "bytes": 59095,
+      "sha256": "566a9bce605364fb705640cb348bfbafb2e3f13f24ab905d98b68391fbc5c0fd"
     },
     {
       "file": "OTRAS_APPS_SANTOCAST.png",

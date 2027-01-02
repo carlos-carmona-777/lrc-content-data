@@ -2778,7 +2778,20 @@
           "color": "#2B2418",
           "button": {
             "label": "Descargar",
-            "ios": "https://apps.apple.com/mx/app/santocast/id6840424066"
+            "ios": "https://apps.apple.com/mx/app/santocast/id6840424066",
+            "android": "https://play.google.com/store/apps/details?id=com.carloscarmona.loshijosdedios"
+          }
+        },
+        {
+          "id": "oratio",
+          "name": "Oratio",
+          "label": "ORACIÓN",
+          "text": "Reza el rosario con una voz que te acompaña, la Liturgia de las Horas y más de 40 oraciones.",
+          "icon": "OTRAS_APPS_ORATIO.png",
+          "color": "#10245C",
+          "button": {
+            "label": "Descargar",
+            "ios": "https://apps.apple.com/app/id6850964704"
           }
         }
       ]
